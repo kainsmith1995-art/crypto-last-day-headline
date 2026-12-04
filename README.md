@@ -2,9 +2,9 @@
 
 Deterministic one-line newspaper headline for make.fun's **The Headline From Crypto's Last Day** competition.
 
-![Competition](https://make.fun/badge/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c.svg)
-![Rank](https://make.fun/badge/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c/kainsmith1995-art/crypto-last-day-headline.svg)
-![Reward](https://make.fun/badge/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c/kainsmith1995-art/crypto-last-day-headline/reward.svg)
+[![make.fun · The Headline From Crypto's Last Day](https://make.fun/badge/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c.svg)](https://make.fun/bounty/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c)
+[![rank](https://make.fun/badge/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c/kainsmith1995-art/crypto-last-day-headline/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c/leaderboard)
+[![reward](https://make.fun/badge/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c/kainsmith1995-art/crypto-last-day-headline/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c)
 
 Competition page: https://make.fun/bounty/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c
 
